@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact — 3è CBCA Mulongwe</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container d-flex justify-content-between flex-wrap gap-2">
+      <span><i class="fas fa-map-marker-alt me-2"></i>Mulongwe, Av. du 30 juin | Poste ecclésiastique d'Uvira</span>
+      <span class="d-none d-md-inline"><i class="fas fa-cross me-1"></i>Kwa Uzuri na Utaratibu — 1 Cor 14:40</span>
+    </div>
+  </div>
+
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">
+        <img src="image/logo_cbca.png" alt="Logo CBCA Mulongwe" />
+        <span>3e CBCA <span>Mulongwe</span></span>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="a-propos.html">À propos</a></li>
+        <li class="nav-item"><a class="nav-link" href="cultes.html">Cultes</a></li>
+        <li class="nav-item"><a class="nav-link" href="evenements.html">Événements</a></li>
+        <li class="nav-item"><a class="nav-link" href="ministeres.html">Ministères</a></li>
+        <li class="nav-item"><a class="nav-link" href="galerie.html">Galerie</a></li>
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+        <li class="nav-item"><a class="nav-link" href="culte-en-direct.html">En direct</a></li>
+        <li class="nav-item ms-lg-2 mt-2 mt-lg-0">
+            <a href="contact.html" class="btn btn-cbca btn-sm">Nous rejoindre</a>
+        </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div class="container hero-content text-center">
+      <span class="badge-hero"><i class="fas fa-envelope me-2"></i>Restons en contact</span>
+      <h1>Contactez-nous</h1>
+      <p class="lead">Une question, un sujet de prière, ou simplement envie de nous rejoindre ?</p>
+    </div>
+  </section>
+
+  <section class="section-padding">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5">
+          <span class="badge badge-cbca px-3 py-2 rounded-pill mb-3"><i class="fas fa-phone me-1"></i> Coordonnées</span>
+          <h2 class="section-title mb-4">Nous joindre</h2>
+          <div class="d-flex align-items-start gap-3 mb-4">
+            <div class="d-flex align-items-center justify-content-center" style="width:48px;height:48px;background:var(--cbca-cream-3);border-radius:12px;flex-shrink:0;">
+              <i class="fas fa-map-marker-alt text-navy"></i>
+            </div>
+            <div>
+              <p class="fw-bold mb-0">Adresse</p>
+              <p class="text-muted mb-0">Mulongwe, Avenue du 30 juin<br />Poste ecclésiastique d'Uvira, Sud-Kivu</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-start gap-3 mb-4">
+            <div class="d-flex align-items-center justify-content-center" style="width:48px;height:48px;background:var(--cbca-cream-3);border-radius:12px;flex-shrink:0;">
+              <i class="fas fa-phone text-navy"></i>
+            </div>
+            <div>
+              <p class="fw-bold mb-0">Téléphone</p>
+              <p class="text-muted mb-0">+243 970 096 597</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-start gap-3 mb-4">
+            <div class="d-flex align-items-center justify-content-center" style="width:48px;height:48px;background:var(--cbca-cream-3);border-radius:12px;flex-shrink:0;">
+              <i class="fas fa-envelope text-navy"></i>
+            </div>
+            <div>
+              <p class="fw-bold mb-0">Email</p>
+              <p class="text-muted mb-0">cbcamulongwe@gmail.com</p>
+            </div>
+          </div>
+          <div class="d-flex align-items-start gap-3 mb-4">
+            <div class="d-flex align-items-center justify-content-center" style="width:48px;height:48px;background:var(--cbca-cream-3);border-radius:12px;flex-shrink:0;">
+              <i class="fas fa-clock text-navy"></i>
+            </div>
+            <div>
+              <p class="fw-bold mb-0">Horaires du secrétariat</p>
+              <p class="text-muted mb-0">Mardi – Samedi : 08h30 – 16h00</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <div class="card-cbca card">
+            <div class="card-body p-4 p-lg-5">
+              <h3 class="h4 mb-4">Envoyer un message</h3>
+              <form id="contact-form" class="needs-validation" novalidate>
+                <div class="row g-3">
+                  <div class="col-md-6">
+                    <label class="form-label fw-semibold" for="full-name">Nom complet</label>
+                    <input type="text" class="form-control" id="full-name" placeholder="Ex : Jean Kabila" required />
+                    <div class="invalid-feedback">Merci d'indiquer votre nom.</div>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label fw-semibold" for="email">Email ou téléphone</label>
+                    <input type="text" class="form-control" id="email" placeholder="exemple@email.com" required />
+                    <div class="invalid-feedback">Merci d'indiquer un contact.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label fw-semibold" for="subject">Objet</label>
+                    <select class="form-select" id="subject" required>
+                      <option value="">Choisir un objet…</option>
+                      <option value="visite">Planifier une visite</option>
+                      <option value="priere">Demande de prière</option>
+                      <option value="bapteme">Baptême / dédicace</option>
+                      <option value="ministere">Rejoindre un ministère</option>
+                      <option value="don">Dons et offrandes</option>
+                      <option value="autre">Autre</option>
+                    </select>
+                    <div class="invalid-feedback">Merci de choisir un objet.</div>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label fw-semibold" for="message">Message</label>
+                    <textarea class="form-control" id="message" rows="5" placeholder="Votre message…" required></textarea>
+                    <div class="invalid-feedback">Merci d'écrire un message.</div>
+                  </div>
+                  <div class="col-12 d-flex justify-content-between align-items-center flex-wrap gap-2">
+                    <small class="text-muted">Réponse sous 24 à 48h.</small>
+                    <button type="submit" class="btn btn-cbca">
+                      <i class="fas fa-paper-plane me-2"></i>Envoyer
+                    </button>
+                  </div>
+                </div>
+              </form>
+
+              <div id="form-success" class="d-none text-center py-5">
+                <div class="d-inline-flex align-items-center justify-content-center mb-3" style="width:64px;height:64px;background:var(--cbca-cream-3);border-radius:50%;">
+                  <i class="fas fa-check-circle fa-2x text-navy"></i>
+                </div>
+                <h4>Merci pour votre message</h4>
+                <p class="text-muted">Votre demande a bien été transmise. Que la paix du Seigneur vous accompagne.</p>
+                <button type="button" class="btn btn-outline-cbca mt-2" onclick="resetContactForm()">Envoyer un autre message</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4">
+          <h4>3e CBCA MULONGWE</h4>
+          <p>Communauté Baptiste au Centre de l'Afrique. Poste Uvira — 19 Postes. Bleu-Blanc-Rouge AG 2013.</p>
+          <div class="mt-3">
+            <a href="https://www.facebook.com/profile.php?id=61588190810548" class="btn btn-outline-light btn-sm rounded-circle me-2" target="_blank" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="btn btn-outline-light btn-sm rounded-circle me-2"><i class="fab fa-youtube"></i></a>
+            <a href="#" class="btn btn-outline-light btn-sm rounded-circle"><i class="fab fa-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2">
+          <h4>Liens</h4>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="a-propos.html">À propos</a></li>
+            <li><a href="cultes.html">Cultes</a></li>
+            <li><a href="evenements.html">Événements</a></li>
+            <li><a href="galerie.html">Galerie</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h4>Axes CBCA</h4>
+          <ul class="list-unstyled small">
+            <li>Évangélisation</li>
+            <li>Formation intégrale</li>
+            <li>Genre &amp; droits humains</li>
+            <li>Protection environnement</li>
+          </ul>
+        </div>
+        <div class="col-lg-3">
+          <h4>Nous trouver</h4>
+          <p><i class="fas fa-map-marker-alt me-2"></i>Mulongwe, Av. 30 juin</p>
+          <p><i class="fas fa-phone me-2"></i>+243 970 096 597</p>
+          <p><i class="fas fa-envelope me-2"></i>cbcamulongwe@gmail.com</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 3e CBCA Mulongwe | Kwa Uzuri na Utaratibu | Dev: <a href="https://devhubtechdrc.com" target="_blank" rel="noopener">Hub Tech DRC</a> — Ngombo Mibaraka Michael</p>
+      </div>
+    </div>
+  </footer>
+
+  <button id="chatbot-toggle" onclick="toggleChat()" aria-label="Ouvrir le chat">🤖</button>
+  <div id="chatbot-container">
+    <div id="chatbot-header"><span>Assistant CBCA</span><span onclick="toggleChat()" style="cursor:pointer">✖</span></div>
+    <div id="chatbot-messages"><p><strong>Assistant :</strong> Bonjour 👋 Bienvenue à la 3e CBCA Mulongwe.</p></div>
+    <div class="p-2">
+      <input id="chatbot-input" class="form-control form-control-sm mb-2" placeholder="Posez votre question..." />
+      <button onclick="sendMessage()" class="btn btn-cbca btn-sm w-100">Envoyer</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/knowledge.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
